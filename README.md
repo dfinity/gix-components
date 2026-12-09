@@ -1,9 +1,7 @@
 # GIX Components
 
-> [!WARNING]
-> **Planned shutdown.** The only known user of GIX Components is [nns-dapp](https://github.com/dfinity/nns-dapp), and it will move the components that it uses into its own repository. After that, we plan to deprecate `@dfinity/gix-components` on npm and archive this repository. If you depend on GIX Components, please tell us in [issue #892](https://github.com/dfinity/gix-components/issues/892).
->
-> Until then, the library is in maintenance mode. It receives critical fixes only. Do not use it for new projects.
+> [!CAUTION]
+> **Deprecated.** GIX Components is no longer maintained, and this repository will be archived. Its only known user, [nns-dapp](https://github.com/dfinity/nns-dapp), keeps its own copy of the components since [dfinity/nns-dapp#8160](https://github.com/dfinity/nns-dapp/pull/8160). Do not use `@dfinity/gix-components` in a project. If you still depend on it, please tell us in [issue #892](https://github.com/dfinity/gix-components/issues/892).
 
 GIX Components is a UI kit developed with [SvelteKit](https://kit.svelte.dev) by the GIX team.
 
